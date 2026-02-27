@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "certapi",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "c47e3b09-1a70-4f6e-8554-592700cf68cf",
+			"database_name": "Domains"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
