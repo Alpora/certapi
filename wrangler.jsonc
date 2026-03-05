@@ -14,8 +14,8 @@
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "openapi-template-db",
-			"database_id": "18d141d5-062d-46a0-a92a-bade3f8c4b00"
+			"database_name": "certapi_db",
+			"database_id": "c47e3b09-1a70-4f6e-8554-592700cf68cf"
 		}
 	],
 	"compatibility_flags": [
